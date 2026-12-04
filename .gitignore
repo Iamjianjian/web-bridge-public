@@ -1,0 +1,40 @@
+# 临时与桥接目录
+.bridge/
+*.tmp
+*.log
+
+# 严禁上传的敏感凭证
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*id_rsa*
+*id_ed25519*
+*credentials*.json
+*secret*.json
+.npmrc
+.pypirc
+.netrc
+
+# 常见构建与依赖产物
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+target/
+bin/
+obj/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
