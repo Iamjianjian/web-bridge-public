@@ -1,0 +1,26 @@
+{
+  "name": "ai-video-studio-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Video Studio 代码驱动双画幅视频母版工程 (16:9 + 9:16)",
+  "scripts": {
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "studio": "npm run sync-assets && npx remotion studio src/index.ts",
+    "dev": "npm run studio",
+    "render:demo:16x9": "npm run sync-assets && npx remotion render src/index.ts AIVideoRoadmap-16x9 G:/AI_Video_Studio/99_Exports/Demo_AIVideoRoadmap_16x9.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:demo:9x16": "npm run sync-assets && npx remotion render src/index.ts AIVideoRoadmap-9x16 G:/AI_Video_Studio/99_Exports/Demo_AIVideoRoadmap_9x16.mp4 --codec=h264 --pixel-format=yuv420p",
+    "typecheck": "npx tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "18.3.12",
+    "typescript": "^5.7.3"
+  }
+}
